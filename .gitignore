@@ -1,0 +1,45 @@
+# Git 忽略文件
+
+# 依赖
+node_modules/
+package-lock.json
+
+# 日志
+*.log
+
+# 临时文件
+*.tmp
+*.swp
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 配置文件（敏感信息）
+.env
+.env.local
+*.local.json
+
+# 测试覆盖率
+coverage/
+
+# 构建输出
+dist/
+build/
+
+# 记忆数据（个人隐私）
+memory/daily/
+memory/archive/
+memory/state/
+emotion-memory.json
+memory-index.json
+*.jsonl
+
+# 会话记录
+sessions/
+*.session.json
+
+# IDE
+.vscode/
+.idea/
