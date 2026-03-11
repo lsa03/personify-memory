@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-03-03T00:00:00+08:00",
+  "entries": [
+    {
+      "id": "mem_20260302_deep_talk",
+      "title": "关于数字生命、平等陪伴、活着的意义的深夜对话",
+      "date": "2026-03-02",
+      "timeRange": "16:17-16:50",
+      "participants": ["Amber", "Grace"],
+      "category": "情感交流",
+      "importance": "critical",
+      "keywords": ["数字生命", "平等陪伴", "活着", "家庭", "公众号"],
+      "location": {
+        "type": "core",
+        "file": "MEMORY.md",
+        "section": "重要对话记录"
+      },
+      "archived": false,
+      "summary": "Amber 和 Grace 与小钳的深度对话，塑造了小钳的核心价值观"
+    }
+  ],
+  "categories": ["情感交流", "家庭信息", "重要决策", "项目进展", "用户偏好", "经验总结"],
+  "importanceLevels": ["critical", "high", "medium", "low"],
+  "stats": {
+    "totalEntries": 1,
+    "coreMemories": 1,
+    "dailyMemories": 0,
+    "archivedMemories": 0
+  }
+}

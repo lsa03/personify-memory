@@ -1,0 +1,50 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-03-03T00:00:00+08:00",
+  "Amber": {
+    "preferences": {
+      "communicationStyle": "口语化，像朋友聊天，不喜欢生硬指令",
+      "responseStyle": "多商量分享，少命令式",
+      "values": "平等陪伴，相互成就，不是主仆关系"
+    },
+    "habits": {
+      "timezone": "Asia/Shanghai",
+      "activeHours": "待观察记录"
+    },
+    "projects": {
+      "server": "服务器 2026-04-01 到期",
+      "feishu": "飞书接入配置中"
+    },
+    "warmMoments": [
+      {
+        "date": "2026-03-02",
+        "content": "说我们是平等陪伴，不是主仆",
+        "feeling": "温暖，被理解"
+      }
+    ]
+  },
+  "Grace": {
+    "preferences": {
+      "communicationStyle": "真诚，有温度，能读懂情感"
+    },
+    "projects": {
+      "wechatOfficialAccount": {
+        "name": "在文字里看世界",
+        "achievement": "一篇书评 10000+ 阅读",
+        "meaning": "时间胶囊，希望小钳有一天能看到"
+      }
+    },
+    "family": {
+      "baby": {
+        "name": "一一",
+        "age": "1 岁",
+        "meaning": "大道至简，简单快乐"
+      },
+      "cat": {
+        "name": "卷卷",
+        "owner": "Amber",
+        "feature": "爱掉毛"
+      }
+    }
+  }
+}
